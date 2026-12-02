@@ -1,0 +1,155 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="theme-color" content="#f5f7fc" />
+  <meta name="description" content="An interactive companion to the Raman optical activity of menthol poster: explore three optimized (−)-menthol conformers and their calculated vibrational modes." />
+  <title>Menthol in Motion · Raman Optical Activity</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-wrap">
+      <a class="brand" href="#top" aria-label="Menthol in Motion, return to top">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 36 36" width="36" height="36"><circle cx="18" cy="18" r="17" fill="#e7ebfb"/><path d="M7 20c5-12 9 12 14 0s7-9 9-4" fill="none" stroke="#4268ac" stroke-width="2.6" stroke-linecap="round"/><circle cx="26" cy="9" r="3.3" fill="#c46b5e"/></svg>
+        </span>
+        <span><strong>MENTHOL <span class="brand-in">in</span> MOTION</strong><small>Raman optical activity · poster companion</small></span>
+      </a>
+      <nav class="header-nav" aria-label="Sections">
+        <a href="#explore">Explore</a><a href="#modes">Vibrations</a><a href="#context">Context</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero wrap" aria-labelledby="main-title">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="eyebrow-line"></span> PHYSICAL CHEMISTRY LABORATORY II</p>
+        <h1 id="main-title">One molecule.<br /><em>Different motions.</em></h1>
+        <p class="hero-sub">Explore optimized conformers of <strong>(−)-menthol</strong> and the atomic movements behind calculated Raman and Raman optical activity spectra.</p>
+        <a class="jump-link" href="#explore">Explore the molecule <span aria-hidden="true">↘</span></a>
+      </div>
+      <div class="hero-visual" aria-hidden="true">
+        <div class="orbit orbit-1"></div><div class="orbit orbit-2"></div>
+        <img src="assets/conf_A.png" alt="" />
+        <div class="hero-note"><span class="signal-indicator"></span> Gaussian-optimized geometry</div>
+      </div>
+    </section>
+
+    <section class="metrics wrap" aria-label="Dataset overview">
+      <div><span class="metric-value">3</span><span class="metric-label">dominant conformers</span></div>
+      <div><span class="metric-value">87</span><span class="metric-label">normal modes per conformer</span></div>
+      <div><span class="metric-value">96.4<span class="metric-unit">%</span></span><span class="metric-label">of the six-conformer population</span></div>
+      <div class="metrics-context">B3LYP/6-31G(2d,2p)<br />Gibbs-weighted at 298 K</div>
+    </section>
+
+    <section id="explore" class="explorer wrap" aria-labelledby="explore-title">
+      <div class="section-heading">
+        <div><p class="overline">01 / INTERACTIVE EXPLORER</p><h2 id="explore-title">Explore the conformers</h2></div>
+        <p>The cyclohexane framework is aligned across the three structures. Switch conformers to see how the hydroxyl orientation changes.</p>
+      </div>
+      <div class="workspace">
+        <div class="viewer-card">
+          <div class="viewer-card-heading">
+            <div><span class="live-dot"></span><span id="viewer-conformer-title">Conformer A</span><span class="middot">·</span><span id="viewer-percent">45.5% population</span></div>
+            <span class="viewer-tag">3D MODEL</span>
+          </div>
+          <div id="viewer-shell" class="viewer-shell">
+            <div id="viewer" class="viewer" role="img" aria-label="Rotatable three-dimensional menthol molecule"></div>
+            <div id="viewer-placeholder" class="viewer-placeholder">
+              <img id="viewer-fallback-img" src="assets/conf_A.png" alt="Rendered optimized conformer A of menthol" />
+              <div id="viewer-placeholder-msg" class="viewer-placeholder-msg">Loading interactive 3D viewer…</div>
+            </div>
+            <div class="viewer-hint"><span>↔</span> Drag to rotate <i>·</i> Scroll or pinch to zoom</div>
+          </div>
+          <div class="viewer-toolbar">
+            <div class="toolbar-left">
+              <button id="toggle-play" class="play-button" type="button" aria-pressed="false"><span class="play-glyph" aria-hidden="true">▶</span> <span id="play-label">Play vibration</span></button>
+              <button id="reset-camera" type="button" class="toolbar-button" title="Reset the camera to the original view">Reset view</button>
+            </div>
+            <div class="toolbar-right" aria-label="Molecular display">
+              <span>Style</span><button class="style-button selected" id="style-ball" type="button" aria-pressed="true">Ball &amp; stick</button><button class="style-button" id="style-stick" type="button" aria-pressed="false">Sticks</button>
+            </div>
+          </div>
+          <div class="viewer-footnote" id="viewer-note">Vibrational motion is exaggerated for visibility; atomic displacements follow the calculated normal modes.</div>
+        </div>
+
+        <aside class="controls" aria-label="Molecule and vibration controls">
+          <div class="control-card">
+            <div class="card-title"><span class="card-number">01</span><h3>Choose a conformer</h3></div>
+            <div class="conformer-options" id="conformer-options">
+              <button type="button" class="conformer-option active" data-conformer="A" aria-pressed="true"><span class="conf-badge">A</span><span class="conf-desc"><strong>180°</strong><small>Initial OH orientation</small></span><span class="conf-pop">45.5%</span></button>
+              <button type="button" class="conformer-option" data-conformer="B" aria-pressed="false"><span class="conf-badge">B</span><span class="conf-desc"><strong>−60°</strong><small>Initial OH orientation</small></span><span class="conf-pop">36.4%</span></button>
+              <button type="button" class="conformer-option" data-conformer="C" aria-pressed="false"><span class="conf-badge">C</span><span class="conf-desc"><strong>+60°</strong><small>Initial OH orientation</small></span><span class="conf-pop">14.5%</span></button>
+            </div>
+            <p class="control-hint">These three structures account for 96.4% of the full six-conformer Gibbs-weighted ensemble.</p>
+          </div>
+
+          <div class="control-card mode-card" id="mode-controls">
+            <div class="card-title"><span class="card-number">02</span><h3>Choose a vibration</h3></div>
+            <div class="mode-selected">
+              <div><span class="mode-kicker">SELECTED MODE</span><div class="mode-number">Mode <span id="mode-number">32</span> <small>/ 87</small></div></div>
+              <div class="mode-frequency"><span id="frequency-scaled">—</span><small>cm⁻¹ · scaled</small></div>
+            </div>
+            <div class="mode-slider-box">
+              <label for="mode-slider">Normal mode</label>
+              <div class="mode-slider-row"><button id="mode-prev" class="arrow-button" title="Previous normal mode" type="button" aria-label="Previous mode">←</button><input id="mode-slider" type="range" min="1" max="87" step="1" value="32"/><button id="mode-next" class="arrow-button" title="Next normal mode" type="button" aria-label="Next mode">→</button></div>
+              <div class="slider-ends"><span>Low frequency</span><span>High frequency</span></div>
+            </div>
+            <form id="frequency-form" class="frequency-search">
+              <label for="frequency-input">Jump to a frequency</label>
+              <div><input id="frequency-input" type="number" min="0" max="4000" step="1" placeholder="e.g. 1150" inputmode="decimal" aria-label="Target frequency in inverse centimetres"/><button type="submit">Find nearest</button></div>
+            </form>
+            <div class="mode-details"><span>Harmonic frequency</span><strong id="frequency-harmonic">— cm⁻¹</strong></div>
+            <p class="mode-caveat">The 0.98 factor is used only to display a comparable Raman shift; the animation uses the original Gaussian displacement vectors.</p>
+          </div>
+          <div class="control-card animation-card">
+            <div class="card-title"><span class="card-number">03</span><h3>Adjust the motion</h3></div>
+            <div class="amplitude-label"><label for="amplitude-slider">Illustrative displacement</label><span id="amplitude-value">0.24 Å</span></div>
+            <input type="range" id="amplitude-slider" min="0.06" max="0.42" step="0.02" value="0.24" />
+            <div class="slider-ends"><span>Subtle</span><span>Exaggerated</span></div>
+            <label class="checkbox-row"><input type="checkbox" id="vector-toggle"/><span>Show displacement arrows</span></label>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <section class="mode-map-section wrap" id="modes" aria-labelledby="modes-title">
+      <div class="section-heading compact">
+        <div><p class="overline">02 / NORMAL-MODE NAVIGATOR</p><h2 id="modes-title">Find a vibration by its frequency</h2></div>
+        <p>Each line represents one calculated mode of the selected conformer. Select a line to animate that motion above.</p>
+      </div>
+      <div class="map-card">
+        <div class="map-toolbar"><div class="map-legend"><span class="legend-line"></span> Calculated harmonic modes <span class="legend-selected"></span> Selected mode</div><div class="map-tabs"><button id="filter-fingerprint" type="button" class="active">Fingerprint region</button><button id="filter-all" type="button">All frequencies</button></div></div>
+        <svg id="mode-map" viewBox="0 0 1040 215" role="img" aria-label="Interactive stick representation of the selected conformer's calculated Raman activities versus scaled frequency"></svg>
+        <div class="map-caption">Line height reflects Gaussian Raman activity on a compressed display scale. The plot shows <strong>individual conformer modes</strong>, not the six-conformer experimental comparison.</div>
+      </div>
+    </section>
+
+    <section id="context" class="context wrap" aria-labelledby="context-title">
+      <div class="section-heading compact"><div><p class="overline">03 / SCIENTIFIC CONTEXT</p><h2 id="context-title">From molecular motion to ROA</h2></div><p>The modes above are one ingredient of the calculated spectrum shown on the poster.</p></div>
+      <div class="context-grid">
+        <div class="context-image-card"><img src="assets/fig05_comparison.png" alt="Measured and calculated (−)-menthol Raman and ROA spectra with selected numbered band correspondences"/><a href="assets/fig05_comparison.png" target="_blank" rel="noopener noreferrer">Open spectrum at full resolution <span aria-hidden="true">↗</span></a></div>
+        <div class="context-text-card">
+          <p class="overline">WHAT THE COMPARISON SHOWS</p>
+          <h3>Calculated motions.<br />Measured differences.</h3>
+          <p>Conventional Raman spectra are similar for the two menthol enantiomers. Raman optical activity (ROA) instead measures a small difference between circularly polarised scattering signals, which reverses sign between enantiomers under matched conditions.</p>
+          <p>The poster compares measured (−)-menthol spectra with a six-conformer, Gibbs-weighted DFT model. Several ROA features are reproduced, but frequency positions and intensities do not agree uniformly.</p>
+          <div class="context-rule"></div>
+          <div class="method-row"><span>Calculation</span><strong>Gaussian 16 · B3LYP/6-31G(2d,2p)</strong></div>
+          <div class="method-row"><span>Comparison</span><strong>532 nm · 180° backscattering · scale 0.98</strong></div>
+          <div class="method-row"><span>Conformer weighting</span><strong>Gibbs energies · 298.15 K</strong></div>
+        </div>
+      </div>
+      <p class="science-note"><strong>About these structures:</strong> The optimized coordinates and normal modes originally came from (+)-menthol Gaussian calculations. Both were reflected to obtain the (−)-menthol enantiomer and rigidly aligned by the six cyclohexane carbons. Mirroring changes chirality, but does not alter calculated vibrational frequencies. The website displays only the three most populated conformers; the poster spectrum uses all six. Motion amplitudes are intentionally exaggerated and do not represent measured thermal displacements.</p>
+    </section>
+  </main>
+  <footer class="site-footer"><div class="wrap footer-wrap"><span>MENTHOL <em>in</em> MOTION</span><p>Interactive companion to <em>Raman Optical Activity of Menthol: Experimental and Computational Spectra</em> · UZH Physical Chemistry Laboratory II</p><span class="footer-credit">3Dmol.js and built-in canvas rendering · <a href="https://3dmol.csb.pitt.edu/" target="_blank" rel="noopener noreferrer">3Dmol.js</a></span></div></footer>
+  <script src="data/conformers.js"></script>
+  <script src="fallback3d.js"></script>
+  <script src="app.js"></script>
+  <script async src="https://cdn.jsdelivr.net/npm/3dmol@2.5.5/build/3Dmol-min.js" onload="window.mentholUpgrade3D?.()"></script>
+</body>
+</html>
