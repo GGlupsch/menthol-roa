@@ -1,0 +1,75 @@
+{
+  "reference_enantiomer": "−",
+  "temperature_K": 298,
+  "frequency_scale": 0.98,
+  "method": "B3LYP/6-31G(2d,2p)",
+  "incident_wavelength_nm": 532,
+  "sources": [
+    {
+      "conformer": "A",
+      "source_file": "MENTHOL_OH_180.LOG",
+      "uploaded_file": "MENTHOL_OH_180.LOG",
+      "sha256": "35cbed34789b6b312ecbfb7326a759efc93dd3f8db76c3686ec3f4aa2c1e2b27",
+      "original_enantiomer": "+",
+      "initial_OH_label": "180°",
+      "population_percent": 45.5,
+      "minus_sdf": "A_180.sdf",
+      "plus_sdf": "A_180_plus.sdf"
+    },
+    {
+      "conformer": "B",
+      "source_file": "MENTHOL_OH_M60.LOG",
+      "uploaded_file": "MENTHOL_OH_M60.LOG",
+      "sha256": "a2c79deb5afefa5445b08f9649c240bd9a82383c963a5872e81e3c8004eb0c76",
+      "original_enantiomer": "+",
+      "initial_OH_label": "−60°",
+      "population_percent": 36.4,
+      "minus_sdf": "B_M60.sdf",
+      "plus_sdf": "B_M60_plus.sdf"
+    },
+    {
+      "conformer": "C",
+      "source_file": "MENTHOL_OH_P60.LOG",
+      "uploaded_file": "MENTHOL_OH_P60.LOG",
+      "sha256": "74965905106b21c3d30ff9f9c64f5cb068e79375c5e3eecf4e0f67cc7bffe802",
+      "original_enantiomer": "+",
+      "initial_OH_label": "+60°",
+      "population_percent": 14.5,
+      "minus_sdf": "C_P60.sdf",
+      "plus_sdf": "C_P60_plus.sdf"
+    },
+    {
+      "conformer": "D",
+      "source_file": "-menthol_240_ROA_532nm.LOG",
+      "uploaded_file": "-MENTHOL_240_ROA_532NM(2).LOG",
+      "sha256": "7eb1960647e26a22a8d3a1d9bc79c94004563355afec69c4fb62c407daf3a8ae",
+      "original_enantiomer": "−",
+      "initial_OH_label": "240°",
+      "population_percent": 2.1,
+      "minus_sdf": "D_240.sdf",
+      "plus_sdf": "D_240_plus.sdf"
+    },
+    {
+      "conformer": "E",
+      "source_file": "-menthol_000_ROA_532nm.LOG",
+      "uploaded_file": "-menthol_000_ROA_532nm(2).LOG",
+      "sha256": "78e0272b1d980f8e7e59564581ca7ba78be9e8a9448f114ae84400b2717edc39",
+      "original_enantiomer": "−",
+      "initial_OH_label": "0°",
+      "population_percent": 1.2,
+      "minus_sdf": "E_000.sdf",
+      "plus_sdf": "E_000_plus.sdf"
+    },
+    {
+      "conformer": "F",
+      "source_file": "-menthol_120_ROA_532nm.LOG",
+      "uploaded_file": "-menthol_120_ROA_532nm(2).LOG",
+      "sha256": "231041a74c0b230dc2ce509244e5f72233ea6ae5ba47a3bcccaac98285aa5722",
+      "original_enantiomer": "−",
+      "initial_OH_label": "120°",
+      "population_percent": 0.3,
+      "minus_sdf": "F_120.sdf",
+      "plus_sdf": "F_120_plus.sdf"
+    }
+  ]
+}
